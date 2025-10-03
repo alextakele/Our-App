@@ -1,0 +1,17 @@
+jupyter
+scikit-learn
+xgboost
+seaborn
+pandas
+numpy
+matplotlib
+imbalanced-learn
+joblib
+shap
+catboost
+scipy
+lightgbm
+statsmodels
+plotly
+tqdm
+category_encoders
